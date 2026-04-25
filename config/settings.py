@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     'envios',
     'clientes',
     'rutas',
+    'core', 
 ]
 
 MIDDLEWARE = [
